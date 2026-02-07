@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <div class="island"></div>
+      <div class="overlay"></div>
+
+<div class="task-screen active">
+  <div class="logout">
+    <button class="menu">
+      <i>
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-logs-icon lucide-logs"><path d="M3 5h1"/><path d="M3 12h1"/><path d="M3 19h1"/><path d="M8 5h1"/><path d="M8 12h1"/><path d="M8 19h1"/><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/></svg>
+      </i>
+    </button>
+    <div class="log-box">
+      <button>
+        remove <i><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-out-icon lucide-log-out"><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg></i>
+      </button>
+    </div>
+  </div>
+        <div class="info">
+        <div class="text">
+          <h2 class="user-name">Hello Shayan</h2>
+          <p class="task-length">Today you have 4 task</p>
+        </div>
+        <div class="img">
+          <img src="./images/boy.png" alt="" />
+        </div>
+      </div>
+      <div class="main">
+        <div class="task-wrapper">
+          <div class="no-task">
+            <p class="no-task-p">Nothing on your list today</p>
+          </div>
+        </div>
+      </div>
+      <div class="add-task">
+        <button class="add-task-btn">+</button>
+      </div>
+      <div class="task-modal">
+        <h2>Create New Task</h2>
+
+        <div class="box">
+          <button class="close">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="30"
+              height="30"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#ff0000"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-x-icon lucide-x"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+          <input type="text" id="input" placeholder="Add Your Task" />
+          <p class="error"></p>
+          <button class="submit">Submit</button>
+        </div>
+      </div>
+      <div class="task-overlay"></div>
+</div>
+
+<!-- name  Screen -->
+   <div class="ball"></div>
+  <div class="ball small "></div>
+ <div class="name-screen ">
+
+  <div class="header">
+    <h2>Gets Started</h2>
+    <p>hey, let's know your name 👋</p>
+  </div>
+
+  <div class="name-box">
+    <label>your name :</label>
+    <input type="text" placeholder="Enter Your Name:" class="name-input">
+    <button class="next-btn">Next</button>
+  </div>
+ </div>
+
+ <div class="ball bottom"></div>
+
+
+
+    </div>
+
+    <script src="/app.js" defer></script>
+    <!-- Development version -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Production version -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </body>
+</html>
