@@ -63,6 +63,8 @@ logBox.addEventListener("click", function () {
   nameScreen.style.display = "flex";
   taskScreen.classList.remove("active");
   nameInput.value = "";
+  logBox.classList.remove("active");
+
 });
 
 const tasksList = JSON.parse(localStorage.getItem("tasks")) || [];
@@ -84,6 +86,8 @@ submitBtn.addEventListener("click", function () {
     error.innerHTML = "task can't be empty";
     error.style.display = "block";
     return;
+  }else {
+     error.style.display = "none";
   }
 
   if (isEditing) {
